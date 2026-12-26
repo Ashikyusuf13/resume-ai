@@ -1,0 +1,82 @@
+cv:
+  name: Arun Kumar
+  location: Chennai, India
+  email: arun.kumar@example.com
+  phone: "+91 98765 43210"
+  website: https://arunkumar.dev
+  social_networks:
+    - network: LinkedIn
+      username: arunkumar-dev
+    - network: GitHub
+      username: arunkumar-dev
+  sections:
+    summary:
+      - Backend Software Engineer with 2+ years of experience building scalable REST APIs and microservices in Python, FastAPI, and PostgreSQL on AWS. Reduced p95 latency by 42% and automated CI/CD workflows with Docker and GitHub Actions.
+    skills:
+      - label: Languages
+        details: Python, SQL, TypeScript, Bash
+      - label: Backend & APIs
+        details: FastAPI, Django, REST APIs, Microservices, JWT, OAuth2
+      - label: Databases & Caching
+        details: PostgreSQL, Redis, MongoDB, SQLAlchemy
+      - label: Cloud, DevOps & Testing
+        details: AWS (EC2, S3, RDS), Docker, GitHub Actions, CI/CD, Git, pytest, Unit Testing, Integration Testing, Linux
+      - label: Core Fundamentals
+        details: System Design, Data Structures, Algorithms, Agile, Code Review
+    experience:
+      - company: Nimbus Tech Solutions
+        position: Software Engineer (Backend)
+        location: Chennai, India
+        start_date: 2024-06
+        end_date: present
+        highlights:
+          - Engineered 12+ high-throughput REST APIs and microservices using Python and FastAPI serving 45,000+ daily active users.
+          - Optimized PostgreSQL indexes and introduced Redis caching, reducing p95 endpoint latency by 42% and database load by 35%.
+          - Automated build, pytest unit testing, integration testing, and Docker deployments via GitHub Actions CI/CD pipelines on AWS, cutting release time from 45 min to 8 min.
+          - Collaborated in an Agile cross-functional team of 8 engineers, conducting weekly code review sessions to maintain 92% test coverage.
+      - company: Kaveri Systems
+        position: Software Engineering Intern
+        location: Bengaluru, India
+        start_date: 2024-01
+        end_date: 2024-05
+        highlights:
+          - Built an internal webhook processing service in Python and PostgreSQL handling 120K+ daily events with 99.9% uptime.
+          - Containerized 3 legacy services using Docker and standardized environment configuration across staging and production Linux servers.
+    projects:
+      - name: PulseQueue — Distributed Task Scheduler
+        date: 2024-11
+        highlights:
+          - Developed an asynchronous job queue using Python, FastAPI, Redis, and Docker processing 5,000+ tasks per minute with automatic retries.
+          - Implemented structured logging, Prometheus metrics, and a lightweight React dashboard for monitoring job health and throughput.
+      - name: QueryLens — SQL Performance Analyzer
+        date: 2023-09
+        highlights:
+          - Created a CLI tool in Python analyzing PostgreSQL EXPLAIN plans and recommending composite indexes, speeding up sample queries by 3.4x.
+    education:
+      - institution: Anna University — College of Engineering, Guindy
+        area: Computer Science and Engineering
+        degree: B.E.
+        start_date: 2020-08
+        end_date: 2024-05
+        location: Chennai, India
+        highlights:
+          - "CGPA: 8.72 / 10.0"
+
+design:
+  theme: engineeringresumes
+  page:
+    size: us-letter
+    top_margin: 0.45in
+    bottom_margin: 0.45in
+    left_margin: 0.5in
+    right_margin: 0.5in
+    show_footer: false
+    show_top_note: false
+  typography:
+    font_size:
+      body: 9.5pt
+      name: 22pt
+      connections: 9pt
+  sections:
+    space_between_regular_entries: 0.28cm
+    space_between_text_based_entries: 0.1cm

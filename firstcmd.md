@@ -1,0 +1,1 @@
+"Read SETUP_FOR_NEW_COMPUTER.md and AGENTS.md completely. Install all dependencies, verify the setup with the sample test, and confirm you are ready for my resume PDF and Job Descriptions."

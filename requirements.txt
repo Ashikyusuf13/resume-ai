@@ -1,0 +1,10 @@
+# Core dynamic high-ATS resume pipeline dependencies
+# Tested with Python 3.12 via uv:
+#   uv venv --python 3.12 .venv
+#   uv pip install --python .venv/Scripts/python.exe -r requirements.txt
+
+rendercv[full]>=2.8
+pdfminer.six>=20260107
+pypdf>=7.4.2
+python-docx>=1.2.0
+pyyaml>=6.0.5

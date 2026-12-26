@@ -1,0 +1,22 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Personal & candidate data (DO NOT share publicly on GitHub)
+gokul-krishnan-cv/
+profile/master_profile.yaml
+input/*
+!input/.gitkeep
+jobs/*
+!jobs/.gitkeep
+tailored/*
+!tailored/.gitkeep
+output/*
+!output/.gitkeep
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.tmp
